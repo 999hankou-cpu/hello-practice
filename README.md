@@ -1,6 +1,6 @@
 # hello-practice
 
-This is a smaple project for practicing Git, GitHub, and pull requests.
+This is a sample project for practicing Git, GitHub, and pull requests.
 
 ## Usage
 
@@ -8,4 +8,10 @@ This is a smaple project for practicing Git, GitHub, and pull requests.
 ./greet.sh Claude
 ```
 
-This will print a freindly greeting message.
+This will print a friendly greeting message.
+
+## Tests
+
+```bash
+./test_greet.sh
+```
